@@ -1,0 +1,25 @@
+{
+  "A": {
+    "version": "Champion E1 — ResNet50 entraîné sur le dataset A (test F1 macro 0,9919)",
+    "entree": "float32 [1, 224, 224, 3], preprocess_input ResNet50",
+    "classes": [
+      { "id": 0, "canonical": "Early Leaf Spot", "affichage": "Tache foliaire précoce" },
+      { "id": 1, "canonical": "Early Rust", "affichage": "Rouille précoce" },
+      { "id": 2, "canonical": "Healthy Leaves", "affichage": "Feuille saine" },
+      { "id": 3, "canonical": "Late Leaf Spot", "affichage": "Tache foliaire tardive" },
+      { "id": 4, "canonical": "Nutrition Deficiency", "affichage": "Carence nutritionnelle" },
+      { "id": 5, "canonical": "Rust", "affichage": "Rouille" }
+    ]
+  },
+  "B": {
+    "version": "E3-V2 — ResNet50 affiné sur le dataset B (test F1 macro 0,9913)",
+    "entree": "float32 [1, 224, 224, 3], preprocess_input ResNet50",
+    "classes": [
+      { "id": 0, "canonical": "ALTERNARIA LEAF SPOT", "affichage": "Alternariose" },
+      { "id": 1, "canonical": "HEALTHY", "affichage": "Feuille saine" },
+      { "id": 2, "canonical": "LEAF SPOT (EARLY AND LATE)", "affichage": "Taches foliaires (précoce et tardive)" },
+      { "id": 3, "canonical": "ROSETTE", "affichage": "Rosette (maladie virale)" },
+      { "id": 4, "canonical": "RUST", "affichage": "Rouille" }
+    ]
+  }
+}

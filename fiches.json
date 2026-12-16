@@ -1,0 +1,215 @@
+{
+  "disclaimer": "Ces fiches sont une aide à la décision issues du mémoire (classification d'images). Elles ne remplacent pas le diagnostic d'un technicien agricole ni les recommandations officielles. Pour tout traitement phytosanitaire, consultez les services agricoles locaux : seuls les produits homologués, aux doses autorisées, doivent être utilisés.",
+  "fiches": {
+    "HEALTHY": {
+      "titre": "Feuille saine",
+      "agent": "Aucun pathogène détecté sur cette image.",
+      "resume": "Le modèle n'a pas détecté de symptôme de maladie sur la photo analysée.",
+      "symptomes": [
+        "Aucune lésion, tache ou pustule détectée sur la feuille photographiée.",
+        "Coloration verte homogène, limbe bien déployé."
+      ],
+      "conditions": [
+        "La maladie peut tout de même être présente sur d'autres feuilles ou plantes de la parcelle.",
+        "Certaines maladies débutent sur la face inférieure ou sur les feuilles basses, peu visibles."
+      ],
+      "lutte": [
+        "Poursuivre la surveillance : inspectez la parcelle toutes les 1 à 2 semaines, surtout en saison des pluies ou par forte humidité.",
+        "Photographiez plusieurs feuilles (faces supérieure et inférieure) et à différents étages du couvert.",
+        "Conservez une rotation culturale adaptée et éliminez les résidus de culture après récolte.",
+        "En cas de doute, montrez la photo ou l'échantillon à un conseiller agricole."
+      ],
+      "note": "Un résultat « sain » sur une seule feuille ne garantit pas l'absence de maladie dans la parcelle entière."
+    },
+    "ALTERNARIA LEAF SPOT": {
+      "titre": "Alternariose (taches alternariennes)",
+      "agent": "Champignons du genre Alternaria spp.",
+      "resume": "Maladie fongique qui provoque des taches brunes à anneaux concentriques sur les feuilles.",
+      "symptomes": [
+        "Taches brunes à brun foncé, arrondies, souvent ornées d'anneaux concentriques en « cible ».",
+        "Nécrose centrale grisâtre à brun noir avec un halo jaune autour de la tache.",
+        "Plusieurs taches peuvent fusionner et provoquer un dessèchement des folioles.",
+        "Les vieilles feuilles et les plantes affaiblies sont les plus touchées."
+      ],
+      "conditions": [
+        "Chaleur associée à une humidité prolongée sur le feuillage (rosées, pluies, irrigation par aspersion).",
+        "Plantes en stress hydrique ou nutritionnel, plus sensibles.",
+        "Densité de semis élevée limitant l'aération du couvert."
+      ],
+      "lutte": [
+        "Éliminer ou enfouir profondément les résidus de culture infectés après récolte.",
+        "Pratiquer une rotation culturale (l'arachide ne revient pas sur la même parcelle avant 2 à 3 ans).",
+        "Éviter les stress hydriques et nutritionnels de la culture.",
+        "Limiter l'humidité du feuillage (irrigation au sol plutôt qu'en aspersion si possible).",
+        "En cas d'attaque sévère, consulter un technicien pour un traitement fongicide homologué (dose et produit autorisés localement)."
+      ],
+      "note": "Ne pas confondre avec les taches foliaires à Cercospora : l'alternariose présente typiquement des anneaux concentriques visibles."
+    },
+    "LEAF SPOT (EARLY AND LATE)": {
+      "titre": "Taches foliaires précoces et tardives",
+      "agent": "Champignons Cercospora arachidicola (tache précoce) et Cercosporidium personatum (tache tardive).",
+      "resume": "Maladies fongiques parmi les plus fréquentes et les plus dommageables de l'arachide : elles réduisent la surface photosynthétique et peuvent provoquer des défoliations importantes.",
+      "symptomes": [
+        "Tache précoce : taches brun-rouge arrondies de 1 à 10 mm sur la face supérieure, halo jaune net autour de la lésion.",
+        "Tache tardive : taches plus sombres, presque noires, visibles surtout sur la face inférieure, souvent alignées le long des nervures.",
+        "Jaunissement puis dessèchement des folioles, défoliation en cas d'attaque sévère.",
+        "Le modèle classe ensemble les formes précoces et tardives (taxonomie du dataset utilisé)."
+      ],
+      "conditions": [
+        "Humidité relative élevée et températures de 20 à 30 °C.",
+        "Pluies fréquentes ou rosées importantes ; feuillage restant mouillé plusieurs heures.",
+        "Parcelles avec résidus de culture infectés non détruits."
+      ],
+      "lutte": [
+        "Rotation culturale de 2 à 3 ans sans arachide ni autres légumineuses hôtes.",
+        "Enfouir ou détruire les résidus de récolte infectés.",
+        "Privilégier des variétés tolérantes/resistantes disponibles localement.",
+        "Semis à densité raisonnable pour aérer le couvert.",
+        "Traitements fongicides préventifs lorsque le seuil d'intervention est atteint (sur avis technique : produits homologués, par exemple à base de chlorothalonil ou de triazoles, aux doses recommandées).",
+        "Dépister régulièrement : commencer les observations dès le stade végétatif."
+      ],
+      "note": "La distinction précoce/tardive se fait surtout par la position des fructifications (face supérieure vs inférieure) ; en cas de doute, les deux maladies se gèrent de façon voisine."
+    },
+    "ROSETTE": {
+      "titre": "Rosette de l'arachide (maladie virale)",
+      "agent": "Complexe viral (Groundnut rosette virus), transmis par le puceron de l'arachide Aphis craccivora.",
+      "resume": "Maladie virale dévastatrice en Afrique : nanisme, déformation et jaunissement des feuilles. Aucun traitement curatif n'existe — la protection repose sur la prévention.",
+      "symptomes": [
+        "Nanisme marqué des plants atteints (rosette : entrenœuds très raccourcis).",
+        "Feuilles chlorotiques (jaunissement) en mosaïque ou en marbrure, parfois en « chiendent ».",
+        "Enroulement et déformation des folioles.",
+        "Les plants infectés jeune produisent peu ou pas de gousses."
+      ],
+      "conditions": [
+        "Vols de pucerons vecteurs (Aphis craccivora), favorisés par un semis tardif.",
+        "Présence de plants réservoirs (arachide volontaire, autres hôtes du puceron) autour de la parcelle.",
+        "Saison chaude avec périodes sèches alternant avec des pluies."
+      ],
+      "lutte": [
+        "Semer tôt, en début de saison des pluies, pour échapper aux vols de pucerons.",
+        "Augmenter la densité de semis : les peuplements denses réduisent la propagation plante à plante par les pucerons.",
+        "Arracher et détruire les plants présentant des symptômes dès leur détection.",
+        "Lutte contre le vecteur : traitement de semences insecticide et/ou protection antipuceron en début de cycle (sur avis technique, produits homologués).",
+        "Utiliser des variétés résistantes à la rosette lorsqu'elles sont disponibles localement.",
+        "Désherber les abords de parcelle (plantes hôtes du puceron)."
+      ],
+      "note": "Maladie virale : aucun fongicide ni traitement curatif n'est efficace sur un plant atteint. La gestion est avant tout préventive et collective (semis précoces simultanés au niveau du village)."
+    },
+    "RUST": {
+      "titre": "Rouille de l'arachide",
+      "agent": "Champignon Puccinia arachidis.",
+      "resume": "Rouille spécifique de l'arachide : pustules orange de spores principalement sur la face inférieure des feuilles, pouvant entraîner une défoliation rapide.",
+      "symptomes": [
+        "Petites pustules (boutons) orange à brun-rouille, surtout sur la face inférieure des folioles.",
+        "Halo jaune visible sur la face supérieure en regard des pustules.",
+        "Les pustules brunissent en vieillissant ; la feuille jaunit puis tombe.",
+        "Défoliation possible en quelques semaines sous forte pression."
+      ],
+      "conditions": [
+        "Humidité élevée et températures douces (environ 18 à 26 °C).",
+        "Pluies tardives ou rosées fréquentes en fin de cycle.",
+        "Culture continue d'arachide (réservoirs de spores sur résidus et plants volontaires)."
+      ],
+      "lutte": [
+        "Privilégier des variétés résistantes ou tolérantes à la rouille disponibles localement.",
+        "Détruire les résidus de culture et les arachides volontaires après récolte.",
+        "Éviter les semis échelonnés qui maintiennent du couvert sensible en toute saison.",
+        "Traitements fongicides en cas de forte pression (sur avis technique : produits homologués, par exemple à base de triazoles ou de chlorothalonil, aux doses recommandées).",
+        "Surveiller la face inférieure des feuilles lors des rondes de scouting."
+      ],
+      "note": "La rouille peut coexister avec les taches foliaires (Cercospora) sur la même feuille : le modèle classe la lésion dominante sur la photo."
+    },
+    "EARLY LEAF SPOT": {
+      "titre": "Tache foliaire précoce (cercosporiose précoce)",
+      "agent": "Champignon Cercospora arachidicola (syn. Passalora arachidicola).",
+      "resume": "Maladie fongique fréquente de l'arachide : taches brun-rouge arrondies surtout sur la face supérieure des feuilles, entourées d'un halo jaune net.",
+      "symptomes": [
+        "Taches brun-rouge à brun foncé, arrondies, de 1 à 10 mm, sur la face supérieure des folioles.",
+        "Halo jaune franc bien visible autour de chaque lésion.",
+        "Lésions d'abord isolées, qui peuvent fusionner et dessécher les folioles.",
+        "Défoliation possible en fin de cycle sous forte pression."
+      ],
+      "conditions": [
+        "Humidité relative élevée, températures de 20 à 30 °C.",
+        "Pluies fréquentes ou rosées ; feuillage restant mouillé plusieurs heures.",
+        "Résidus de culture infectés non détruits et semis successifs d'arachide."
+      ],
+      "lutte": [
+        "Rotation culturale de 2 à 3 ans sans arachide ni légumineuses hôtes.",
+        "Enfouir ou détruire les résidus de récolte infectés.",
+        "Privilégier des variétés tolérantes/resistantes disponibles localement.",
+        "Traitements fongicides préventifs au seuil d'intervention (sur avis technique : produits homologués, par exemple à base de chlorothalonil ou de triazoles, aux doses recommandées).",
+        "Dépister dès le stade végétatif, en observant les feuilles basses."
+      ],
+      "note": "La distinction avec la tache tardive (même complexe des cercosporioses) est délicate : elle repose surtout sur la face foliaire porteuse des fructifications. Les deux maladies se gèrent de façon voisine."
+    },
+    "LATE LEAF SPOT": {
+      "titre": "Tache foliaire tardive (cercosporiose tardive)",
+      "agent": "Champignon Cercosporidium personatum (syn. Passalora personata).",
+      "resume": "Forme la plus dommageable des cercosporioses : taches presque noires, surtout sur la face inférieure des feuilles, souvent alignées le long des nervures. C'est la classe la plus fragile du modèle (10 des 13 erreurs du test A).",
+      "symptomes": [
+        "Taches brun très foncé à presque noires, plus petites que celles de la forme précoce.",
+        "Localisées surtout sur la face inférieure des folioles, souvent alignées le long des nervures.",
+        "Halo jaune peu marqué ou absent.",
+        "Défoliation rapide en conditions favorables (humidité + chaleur)."
+      ],
+      "conditions": [
+        "Saison des pluies, humidité longue durée sur le feuillage.",
+        "Fin de cycle et variétés sensibles.",
+        "Résidus infectés et repousses d'arachide autour de la parcelle."
+      ],
+      "lutte": [
+        "Rotation culturale de 2 à 3 ans sans arachide.",
+        "Détruire résidus et repousses après récolte.",
+        "Variétés tolérantes ; densité de semis raisonnable pour aérer le couvert.",
+        "Fongicides au seuil d'intervention (sur avis technique, produits homologués).",
+        "Observer la face inférieure des feuilles lors du dépistage."
+      ],
+      "note": "La frontière précoce/tardive est en partie conventionnelle, y compris pour un observateur humain : le modèle du projet place ici la majorité de ses erreurs résiduelles (confusion avec la forme précoce)."
+    },
+    "EARLY RUST": {
+      "titre": "Rouille au stade précoce",
+      "agent": "Champignon Puccinia arachidis (stade début d'infection).",
+      "resume": "Début de la rouille de l'arachide : pustules orange peu nombreuses et de petite taille, sans défoliation encore engagée. Le jeu A la distingue du stade établi (Rust).",
+      "symptomes": [
+        "Quelques pustules (boutons) orange pâle, de petite taille, sur la face inférieure des folioles.",
+        "Petits halos jaunes punctiformes visibles sur la face supérieure en regard.",
+        "Feuillage encore vert et fonctionnel."
+      ],
+      "conditions": [
+        "Début de saison favorable : humidité élevée et températures douces (18-26 °C).",
+        "Contamination venue de résidus infectés, de repousses ou de cultures voisines."
+      ],
+      "lutte": [
+        "Dépister tôt : retourner les feuilles lors des rondes de surveillance.",
+        "C'est le bon moment pour un traitement préventif si le seuil est atteint (sur avis technique, produits homologués).",
+        "Éliminer résidus et repousses ; éviter les semis échelonnés qui maintiennent du couvert sensible.",
+        "Privilégier des variétés tolérantes à la rouille disponibles localement."
+      ],
+      "note": "La distinction stade précoce / stade établi est la paire la plus proche du jeu A (similarité 0,795 dans l'espace du champion) : une prédiction entre les deux mérite une vérification en champ."
+    },
+    "NUTRITION DEFICIENCY": {
+      "titre": "Carence nutritionnelle (désordre physiologique)",
+      "agent": "Déficience minérale (azote, fer, magnésium, etc.) ou stress racinaire — pas un pathogène.",
+      "resume": "Le modèle regroupe sous cette classe les feuilles présentant des jaunissements ou décolorations d'origine nutritionnelle : chlorose générale (azote), jaunissement inter-nervaires (magnésium, fer), nanisme généralisé.",
+      "symptomes": [
+        "Jaunissement généralisé et homogène des feuilles basses (carence en azote typique).",
+        "Chlorose inter-nervaire, nervures restant vertes (fer, magnésium).",
+        "Croissance ralentie, plant chétif, feuilles petites et pâles.",
+        "Absence de lésion, de tache necrosée ou de pustule."
+      ],
+      "conditions": [
+        "Sol épuisé ou pauvre (faible matière organique, carence induite).",
+        "Absence ou insuffisance de fertilisation ; pH inadapté bloquant certains éléments.",
+        "Stress hydrique ou mauvais enracinement limitant l'absorption."
+      ],
+      "lutte": [
+        "Faire analyser le sol et suivre les recommandations de fumure.",
+        "Apports organiques (compost, fumier bien décomposé) ou engrais minéraux adaptés.",
+        "Corriger le pH (amendement calcaire si sol acide) avant la fertilisation.",
+        "Attention : un jaunissement peut aussi être viral (rosette) ou dû au stress hydrique — vérifier plusieurs plantes et la présence de pucerons avant de conclure."
+      ],
+      "note": "Cette classe est une catégorie de repli pour tout désordre non parasitaire : la confirmation passe par l'observation de la parcelle (homogénéité des symptômes, historique de fertilisation) plutôt que par la seule feuille."
+    }
+  }
+}
